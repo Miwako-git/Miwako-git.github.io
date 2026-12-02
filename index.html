@@ -314,6 +314,7 @@
   .card-teal   { --icon-bg: #d8f5f0; }
   .card-orange { --icon-bg: #fff0e4; }
   .card-green  { --icon-bg: #dcf5ec; }
+  .card-pink   { --icon-bg: #fbe4f2; }
 
   /* ── STRENGTHS ── */
   .strength-grid {
@@ -776,7 +777,69 @@
         </div>
       </div>
 
-      <!-- 3: YouTube急成長チャンネル発見ツール -->
+      <!-- 3: 関西弁AIタロット占いアプリ -->
+      <div class="project-card card-pink fade-in">
+        <div class="match-badge ja">AI連携Webアプリ</div>
+        <div class="match-badge en">AI-Powered Web App</div>
+        <div class="project-header">
+          <div class="project-icon">🃏</div>
+          <div class="project-title-area">
+            <div class="project-title ja">関西弁AIタロット占いアプリ</div>
+            <div class="project-title en">Kansai-Dialect AI Tarot Reader</div>
+            <div class="project-subtitle">HTML / CSS / JS + Gemini API + Cloudflare Workers</div>
+          </div>
+        </div>
+        <div class="project-flow ja">
+          <div class="flow-item">
+            <div class="flow-label problem">課題</div>
+            <div class="flow-text">占いアプリの多くは定型文を返すだけで、自分の質問に合わせた答えが返ってこない。AIで鑑定文を作りたいが、APIキーを公開ページに置くと盗まれる危険がある。</div>
+          </div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-item">
+            <div class="flow-label solution">解決策</div>
+            <div class="flow-text">全78枚の解説を関西弁で書き下ろし、質問内容に合わせてGemini APIが鑑定文を生成する仕組みを構築。APIキーはCloudflare Workersで中継して画面側に一切出さない構成に。3枚引きの同時リクエストで起きたエラーは、直列処理と自動リトライで解決した。</div>
+          </div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-item">
+            <div class="flow-label result">結果</div>
+            <div class="flow-text">ブラウザだけで、質問に合わせた関西弁の鑑定が受けられるアプリとして公開。Python → Streamlit → HTML/JS と作り直す過程で、外部APIの扱いと安全な鍵管理を実地で身につけた。</div>
+          </div>
+        </div>
+        <div class="project-flow en">
+          <div class="flow-item">
+            <div class="flow-label problem">Problem</div>
+            <div class="flow-text">Most fortune-telling apps return canned text that ignores the user's actual question. Using an AI API directly from a public page would expose the API key.</div>
+          </div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-item">
+            <div class="flow-label solution">Solution</div>
+            <div class="flow-text">Wrote original Kansai-dialect meanings for all 78 cards, and had Gemini API generate readings tailored to each question. Routed API calls through Cloudflare Workers so the key never reaches the browser. Fixed errors from simultaneous 3-card requests with serialized calls and automatic retry.</div>
+          </div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-item">
+            <div class="flow-label result">Result</div>
+            <div class="flow-text">A live browser app giving personalized readings in Kansai dialect. Rebuilding it from Python to Streamlit to HTML/JS taught hands-on API integration and secure key handling.</div>
+          </div>
+        </div>
+        <span class="tech-label ja">使用している技術</span>
+        <span class="tech-label en">Tech Stack</span>
+        <div class="tech-stack">
+          <span class="tech">HTML / CSS / JS</span>
+          <span class="tech">Gemini API</span>
+          <span class="tech">Cloudflare Workers</span>
+          <span class="tech">GitHub Pages</span>
+          <span class="tech ja">レート制限対策</span>
+          <span class="tech en">Rate-limit Handling</span>
+        </div>
+        <div class="project-links">
+          <a href="https://miwako-git.github.io/tarot/" target="_blank" class="project-link ja">アプリを見る</a>
+          <a href="https://miwako-git.github.io/tarot/" target="_blank" class="project-link en">Live App</a>
+          <a href="https://github.com/Miwako-git/tarot" target="_blank" class="project-link ja">GitHubで詳細を見る</a>
+          <a href="https://github.com/Miwako-git/tarot" target="_blank" class="project-link en">View on GitHub</a>
+        </div>
+      </div>
+
+      <!-- 4: YouTube急成長チャンネル発見ツール -->
       <div class="project-card card-cyan fade-in">
         <div class="match-badge ja">リサーチ自動化</div>
         <div class="match-badge en">Research</div>
@@ -838,7 +901,7 @@
         </div>
       </div>
 
-      <!-- 4: バズりサムネリサーチツール -->
+      <!-- 5: バズりサムネリサーチツール -->
       <div class="project-card card-teal fade-in">
         <div class="match-badge ja">競合分析・可視化</div>
         <div class="match-badge en">Analysis</div>
@@ -900,7 +963,7 @@
         </div>
       </div>
 
-      <!-- 5: 暗記革命 -->
+      <!-- 6: 暗記革命 -->
       <div class="project-card card-orange fade-in">
         <div class="match-badge ja">コンテンツ制作・品質管理</div>
         <div class="match-badge en">Content QA</div>
@@ -981,7 +1044,7 @@
         </div>
       </div>
 
-      <!-- 6: Beyond Gravity -->
+      <!-- 7: Beyond Gravity -->
       <div class="project-card card-green fade-in">
         <div class="match-badge ja">動画制作・チャンネル運営</div>
         <div class="match-badge en">Video / Channel</div>
